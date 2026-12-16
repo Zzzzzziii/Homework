@@ -2,7 +2,7 @@ package cn;
 
 import java.util.Scanner;
 
-public class task2 {
+public class AbsoluteValue {
     public static void main() {
         Scanner sc = new Scanner(System.in);
         int num=sc.nextInt();

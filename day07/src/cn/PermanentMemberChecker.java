@@ -2,7 +2,7 @@ package cn;
 
 import java.util.Scanner;
 
-public class task5 {
+public class PermanentMemberChecker {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String country = sc.nextLine().trim();

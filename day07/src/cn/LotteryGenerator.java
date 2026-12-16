@@ -2,15 +2,15 @@ package cn;
 
 import java.util.Scanner;
 
-public class task3 {
+public class LotteryGenerator {
     public static void main(String[] args)  {
         Scanner sc = new Scanner(System.in);
         int t=sc.nextInt();
         int count=sc.nextInt();
-        int[][] res=lottery(t,count);
-        print(res);
+        int[][] res=generateTickets(t,count);
+        printTickets(res);
     }
-    public  static int[][] lottery(int t,int count) {
+    public  static int[][] generateTickets(int t,int count) {
         int[][] l=new int[count][t];
         for(int i=0;i<count;i++) {
             for (int j = 0; j < t; j++) {
@@ -19,7 +19,7 @@ public class task3 {
         }
         return l;
     }
-    public static void print(int[][] res) {
+    public static void printTickets(int[][] res) {
         for (int i = 0; i < res.length; i++) {
             for (int j = 0; j < res.length; j++) {
                 System.out.print(res[i][j] + " ");
