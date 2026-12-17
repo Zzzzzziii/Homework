@@ -1,4 +1,4 @@
-package demo.objArray;
+package teachingdemo.objArray;
 
 public class Main {
     public static void main(String[] args) {

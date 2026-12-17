@@ -1,4 +1,4 @@
-package staticDemo;
+package teachingdemo.demo;
 
 public class Student {
     public Student() {

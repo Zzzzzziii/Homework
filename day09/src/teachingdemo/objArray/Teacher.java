@@ -1,4 +1,4 @@
-package demo.objArray;
+package teachingdemo.objArray;
 
 public class Teacher {
     public void sign(Student[] students) {

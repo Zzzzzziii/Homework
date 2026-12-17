@@ -1,4 +1,4 @@
-package demo.objArray;
+package teachingdemo.objArray;
 
 public class Student {
     private String name;

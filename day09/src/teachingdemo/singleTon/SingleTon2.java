@@ -1,4 +1,4 @@
-package singleTon;
+package teachingdemo.singleTon;
 
 public class SingleTon2 {
     private SingleTon2(){};

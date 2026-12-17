@@ -1,8 +1,4 @@
-package staticDemo;
-
-import demo.objArray.Student;
-
-import java.util.function.Predicate;
+package teachingdemo.demo;
 
 public class Test {
     public static void main(String[] args) {
